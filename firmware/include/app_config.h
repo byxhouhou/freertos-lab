@@ -1,0 +1,17 @@
+#ifndef APP_CONFIG_H
+#define APP_CONFIG_H
+
+#define APP_UART_RX_QUEUE_LENGTH       256U
+#define APP_UART_FRAME_MAX_LENGTH      128U
+#define APP_UART_PARSER_TASK_STACK     768U
+#define APP_RTOS_DEMO_TASK_STACK       512U
+#define APP_TASK_PRIORITY_LOW          2U
+#define APP_TASK_PRIORITY_NORMAL       3U
+#define APP_TASK_PRIORITY_HIGH         4U
+
+#define APP_EVENT_UART_FRAME_READY     (1U << 0U)
+#define APP_EVENT_DIAG_REQUEST_READY   (1U << 1U)
+#define APP_EVENT_TBOX_HEARTBEAT       (1U << 2U)
+
+#endif
+
